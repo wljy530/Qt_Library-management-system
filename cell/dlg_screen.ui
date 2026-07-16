@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dlg_Screen</class>
+ <widget class="QDialog" name="Dlg_Screen">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>927</width>
+    <height>606</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>927</width>
+    <height>606</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>927</width>
+    <height>606</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="spacing">
+    <number>0</number>
+   </property>
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   <item>
+    <widget class="QWidget" name="widget" native="true">
+     <property name="styleSheet">
+      <string notr="true">QWidget#widget {
+    border-image: url(:/images/screen.png) 0 0 0 0 stretch stretch;
+}</string>
+     </property>
+     <widget class="QLabel" name="label">
+      <property name="geometry">
+       <rect>
+        <x>140</x>
+        <y>140</y>
+        <width>631</width>
+        <height>151</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <family>华文行楷</family>
+        <pointsize>35</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLabel {
+    background: transparent;
+    border: none;
+}</string>
+      </property>
+      <property name="text">
+       <string>欢迎来到图书管理系统</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="registerBtn">
+      <property name="geometry">
+       <rect>
+        <x>130</x>
+        <y>380</y>
+        <width>131</width>
+        <height>81</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <family>华文行楷</family>
+        <pointsize>25</pointsize>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background-color: rgba(255, 255, 255, 180); /* 半透明白色背景 */
+    border: 1px solid rgba(255, 255, 255, 200); /* 浅色边框 */
+    border-radius: 5px;                        /* 圆角 */
+    color: #333333;                            /* 文字颜色改为深灰，更有质感 */
+    padding: 5px 15px;                         /* 增加一点内边距 */
+    font-weight: bold;                         /* 加粗字体 */
+}
+
+QPushButton:hover {
+    background-color: rgba(255, 255, 255, 220); /* 鼠标悬停时变亮 */
+    border: 1px solid #78a5f1;                  /* 悬停时边框变蓝色 */
+}
+
+QPushButton:pressed {
+    background-color: rgba(200, 200, 200, 150); /* 按下时变暗 */
+}</string>
+      </property>
+      <property name="text">
+       <string>注册</string>
+      </property>
+      <property name="checkable">
+       <bool>false</bool>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="loginBtn">
+      <property name="geometry">
+       <rect>
+        <x>390</x>
+        <y>380</y>
+        <width>131</width>
+        <height>81</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <family>华文行楷</family>
+        <pointsize>25</pointsize>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background-color: rgba(255, 255, 255, 180); /* 半透明白色背景 */
+    border: 1px solid rgba(255, 255, 255, 200); /* 浅色边框 */
+    border-radius: 5px;                        /* 圆角 */
+    color: #333333;                            /* 文字颜色改为深灰，更有质感 */
+    padding: 5px 15px;                         /* 增加一点内边距 */
+    font-weight: bold;                         /* 加粗字体 */
+}
+
+QPushButton:hover {
+    background-color: rgba(255, 255, 255, 220); /* 鼠标悬停时变亮 */
+    border: 1px solid #78a5f1;                  /* 悬停时边框变蓝色 */
+}
+
+QPushButton:pressed {
+    background-color: rgba(200, 200, 200, 150); /* 按下时变暗 */
+}</string>
+      </property>
+      <property name="text">
+       <string>登录</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="exitBtn">
+      <property name="geometry">
+       <rect>
+        <x>650</x>
+        <y>380</y>
+        <width>131</width>
+        <height>81</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <family>华文行楷</family>
+        <pointsize>25</pointsize>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background-color: rgba(255, 255, 255, 180); /* 半透明白色背景 */
+    border: 1px solid rgba(255, 255, 255, 200); /* 浅色边框 */
+    border-radius: 5px;                        /* 圆角 */
+    color: #333333;                            /* 文字颜色改为深灰，更有质感 */
+    padding: 5px 15px;                         /* 增加一点内边距 */
+    font-weight: bold;                         /* 加粗字体 */
+}
+
+QPushButton:hover {
+    background-color: rgba(255, 255, 255, 220); /* 鼠标悬停时变亮 */
+    border: 1px solid #78a5f1;                  /* 悬停时边框变蓝色 */
+}
+
+QPushButton:pressed {
+    background-color: rgba(200, 200, 200, 150); /* 按下时变暗 */
+}</string>
+      </property>
+      <property name="text">
+       <string>退出</string>
+      </property>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

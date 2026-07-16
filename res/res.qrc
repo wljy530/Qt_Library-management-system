@@ -1,0 +1,21 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>screen.png</file>
+        <file>login.png</file>
+        <file>register.png</file>
+        <file>dog.ico</file>
+        <file>saveuser.png</file>
+        <file>book.png</file>
+        <file>admin.jpg</file>
+        <file>books.png</file>
+        <file>borrow.png</file>
+        <file>cutehang.ico</file>
+        <file>data.png</file>
+        <file>guanli.png</file>
+        <file>kucun.png</file>
+        <file>reverse.png</file>
+        <file>user.png</file>
+        <file>yonghu.png</file>
+        <file>operateBook.png</file>
+    </qresource>
+</RCC>
